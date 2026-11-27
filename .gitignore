@@ -1,0 +1,23 @@
+# secrets (API keys)
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# node
+node_modules/
+dist/
+
+# models and media
+*.pt
+*.mp4
+!backend/test_video.mp4
+
+# editor / OS
+.vscode/
+Thumbs.db
